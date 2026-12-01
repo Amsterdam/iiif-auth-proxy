@@ -80,7 +80,7 @@ isodate==0.7.2
     #   azure-storage-queue
 jwcrypto==1.6.2
     # via datapunt-authorization-django
-keystoneauth1==5.19.0
+keystoneauth1==5.20.0
     # via python-keystoneclient
 msal==1.39.0
     # via
