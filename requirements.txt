@@ -4,7 +4,7 @@
 #
 #    pip-compile --allow-unsafe --output-file=requirements.txt requirements.in
 #
-asgiref==3.13.0
+asgiref==3.14.0
     # via
     #   django
     #   django-cors-headers
@@ -63,9 +63,9 @@ django-ratelimit==4.1.0
     # via -r requirements.in
 googleapis-common-protos==1.76.0
     # via opentelemetry-exporter-otlp-proto-grpc
-grpcio==1.85.4
+grpcio==1.86.1
     # via opentelemetry-exporter-otlp-proto-grpc
-idna==3.20
+idna==3.22
     # via requests
 iso8601==2.1.0
     # via
@@ -78,11 +78,11 @@ isodate==0.7.2
     #   azure-keyvault-secrets
     #   azure-storage-blob
     #   azure-storage-queue
-jwcrypto==1.6.2
+jwcrypto==1.6.4
     # via datapunt-authorization-django
 keystoneauth1==5.20.0
     # via python-keystoneclient
-msal==1.39.0
+msal==1.40.0
     # via
     #   azure-identity
     #   msal-extensions
@@ -182,7 +182,7 @@ oslo-i18n==6.9.0
     #   python-keystoneclient
 oslo-serialization==5.11.0
     # via python-keystoneclient
-oslo-utils==10.3.0
+oslo-utils==10.4.0
     # via
     #   oslo-serialization
     #   python-keystoneclient
@@ -198,9 +198,9 @@ pbr==7.1.3
     #   oslo-i18n
     #   oslo-utils
     #   python-keystoneclient
-pillow-simd==12.1.1.post0
+pillow-simd==13.0.0.post0
     # via -r requirements.in
-protobuf==7.36.2
+protobuf==7.37.1
     # via
     #   googleapis-common-protos
     #   opentelemetry-proto
@@ -214,13 +214,13 @@ pyjwt[crypto]==2.15.1
     # via
     #   -r requirements.in
     #   msal
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via oslo-utils
 python-keystoneclient==6.0.0
     # via -r requirements.in
 python-swiftclient==4.11.0
     # via -r requirements.in
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   oslo-config
     #   oslo-utils
@@ -264,7 +264,7 @@ typing-extensions==4.16.0
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
     #   os-service-types
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 uwsgi==2.0.31
     # via -r requirements.in
